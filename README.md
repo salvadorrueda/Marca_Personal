@@ -13,7 +13,7 @@ Treballar-la vol dir decidir tres coses i ser-hi coherent a tot arreu:
 
 | Peça | Pregunta | Exemple per a en Salvador |
 | --- | --- | --- |
-| **Qui sóc** | Què faig i des d'on? | Professor d'informàtica (ASIX i FPB) |
+| **Qui sóc** | Què faig i des d'on? | Professor d'informàtica (ASIX, especialitat en ciberseguretat) |
 | **Què aporto** | Quin problema resolc, per a qui? | Material pràctic per aprendre sistemes, xarxes, programació i IA fent coses reals |
 | **Com ho demostro** | On es pot veure la feina? | Projectes, tallers, repositoris, articles |
 
@@ -25,7 +25,7 @@ No és fer-se publicitat ni inventar-se un personatge. És **fer visible la fein
 2. **Diu el que tu vols dir.** Si no expliques tu què fas, ho expliquen les restes que hi hagi per internet, o ningú.
 3. **Obre portes.** Col·laboracions, formacions, xerrades, projectes Erasmus, ofertes de feina. Qui sap què fas pot pensar en tu.
 4. **Dona valor a la feina feta.** Hi ha molts projectes de classe acabats (Mikrotik, DNSSEC, Moodle, WordPress, agents d'IA...). Mostrar-los els converteix en un portafoli.
-5. **És exemple per als alumnes.** A ASIX i FPB els alumnes també han de tenir portafoli i perfil professional. Un professor que ho fa pot ensenyar-ho amb el seu propi cas.
+5. **És exemple per als alumnes.** A ASIX els alumnes també han de tenir portafoli i perfil professional. Un professor que ho fa pot ensenyar-ho amb el seu propi cas.
 6. **És un domini propi.** Un domini teu no depèn de cap xarxa social: si una plataforma tanca o canvia les normes, la web continua sent teva.
 
 ## 3. Com està ara salvadorruedapau.com
