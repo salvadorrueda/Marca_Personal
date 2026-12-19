@@ -60,6 +60,7 @@ El 19-12-2026 hi vam apuntar el domini:
 - Al DNS d'IONOS, l'àpex té els quatre `A` (`185.199.108-111.153`) i els quatre `AAAA` (`2606:50c0:8000-8003::153`) de GitHub Pages, i `www` és un `CNAME` a `salvadorrueda.github.io`. Ho va canviar l'Ada amb l'API d'IONOS i la clau d'acme.sh de dh01.
 - Abans, l'àpex i `www` tenien `A 217.160.0.136` i `AAAA 2001:8d8:100f:f000::200` (el redirector d'IONOS cap al Google Sites). **IONOS esborra aquests quatre registres junts** si se n'esborra un.
 - El correu (`MX` d'IONOS i el `TXT` de l'SPF) i els `NS` no es van tocar.
+- El certificat de Let's Encrypt el fa i el renova sol GitHub (per a l'àpex i `www`), i «Enforce HTTPS» està activat: `http` i `www` redirigeixen a `https://salvadorruedapau.com/` (comprovat el 19-12-2026).
 - Per evitar que un altre compte reclami el domini (*domain takeover*), el domini es verifica al compte de GitHub amb el `TXT` `_github-pages-challenge-salvadorrueda.salvadorruedapau.com` (creat el 19-12-2026). **No s'ha d'esborrar.**
 
 ### On allotjar-la (fase 4)
