@@ -81,7 +81,7 @@ python3 -m http.server 8000
 
 ## 6. Pendent de decidir (en Salvador)
 
-- [ ] Revisar els textos de `web/index.html`: els marcats amb **[PER COMPLETAR]** no els sé i no me'ls he inventat (el centre).
+- [x] Omplir el centre: Institut Camí de Mar de Calafell (19-12-2026).
 - [ ] Si més endavant hi tornem a posar projectes i contacte (els vam treure el 19-12-2026).
 - [ ] On s'allotja (fase 4) i qui toca el DNS d'IONOS.
 - [ ] Si la web ha de ser en català sol o també en castellà i anglès.
