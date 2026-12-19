@@ -46,9 +46,15 @@ Conclusió: la web actual **no ajuda gens** la marca personal i, amb https, fa m
 | 1 | Definir el missatge: qui sóc, què aporto, a qui m'adreço | 🚧 esborrany a `web/index.html` |
 | 2 | Triar què es mostra: projectes, tallers, enllaços | 🚧 proposta a `web/index.html` |
 | 3 | Fer la web nova (estàtica, una sola pàgina, sense dependències) | ✅ primera versió a `web/` |
-| 4 | Decidir on s'allotja i activar https | ⏸️ cal que decideixi en Salvador |
+| 4 | Allotjar-la i activar https | ✅ a GitHub Pages des del 19-12-2026 (falta el domini) |
 | 5 | Coherència: mateixa foto, frase i enllaços a GitLab, LinkedIn, etc. | 💡 |
 | 6 | Mantenir-la: afegir un projecte nou quan se n'acabi un | 💡 |
+
+### Publicació
+
+Des del 19-12-2026 la web és a GitHub Pages: https://salvadorrueda.github.io/Marca_Personal/ (repositori `salvadorrueda/Marca_Personal`). Cada push a `main` la torna a publicar amb el flux `.github/workflows/pages.yml`, que només puja la carpeta `web/`.
+
+Falta apuntar-hi `salvadorruedapau.com`: posar el domini a la configuració de Pages i canviar el DNS a IONOS.
 
 ### On allotjar-la (fase 4)
 
@@ -83,5 +89,6 @@ python3 -m http.server 8000
 
 - [x] Omplir el centre: Institut Camí de Mar de Calafell (19-12-2026).
 - [ ] Si més endavant hi tornem a posar projectes i contacte (els vam treure el 19-12-2026).
-- [ ] On s'allotja (fase 4) i qui toca el DNS d'IONOS.
+- [x] On s'allotja: GitHub Pages (19-12-2026).
+- [ ] Canviar el DNS a IONOS perquè salvadorruedapau.com porti a GitHub Pages.
 - [ ] Si la web ha de ser en català sol o també en castellà i anglès.
