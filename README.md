@@ -46,7 +46,7 @@ Conclusió: la web actual **no ajuda gens** la marca personal i, amb https, fa m
 | 1 | Definir el missatge: qui sóc, què aporto, a qui m'adreço | 🚧 esborrany a `web/index.html` |
 | 2 | Triar què es mostra: projectes, tallers, enllaços | 🚧 proposta a `web/index.html` |
 | 3 | Fer la web nova (estàtica, una sola pàgina, sense dependències) | ✅ primera versió a `web/` |
-| 4 | Allotjar-la i activar https | ✅ a GitHub Pages des del 19-12-2026 (falta el domini) |
+| 4 | Allotjar-la, posar-hi el domini i activar https | ✅ a GitHub Pages amb salvadorruedapau.com des del 19-12-2026 |
 | 5 | Coherència: mateixa foto, frase i enllaços a GitLab, LinkedIn, etc. | 💡 |
 | 6 | Mantenir-la: afegir un projecte nou quan se n'acabi un | 💡 |
 
@@ -54,7 +54,12 @@ Conclusió: la web actual **no ajuda gens** la marca personal i, amb https, fa m
 
 Des del 19-12-2026 la web és a GitHub Pages: https://salvadorrueda.github.io/Marca_Personal/ (repositori `salvadorrueda/Marca_Personal`). Cada push a `main` la torna a publicar amb el flux `.github/workflows/pages.yml`, que només puja la carpeta `web/`.
 
-Falta apuntar-hi `salvadorruedapau.com`: posar el domini a la configuració de Pages i canviar el DNS a IONOS.
+El 19-12-2026 hi vam apuntar el domini:
+
+- A la configuració de Pages hi ha el domini `salvadorruedapau.com` (GitHub hi redirigeix també `www`).
+- Al DNS d'IONOS, l'àpex té els quatre `A` (`185.199.108-111.153`) i els quatre `AAAA` (`2606:50c0:8000-8003::153`) de GitHub Pages, i `www` és un `CNAME` a `salvadorrueda.github.io`. Ho va canviar l'Ada amb l'API d'IONOS i la clau d'acme.sh de dh01.
+- Abans, l'àpex i `www` tenien `A 217.160.0.136` i `AAAA 2001:8d8:100f:f000::200` (el redirector d'IONOS cap al Google Sites). **IONOS esborra aquests quatre registres junts** si se n'esborra un.
+- El correu (`MX` d'IONOS i el `TXT` de l'SPF) i els `NS` no es van tocar.
 
 ### On allotjar-la (fase 4)
 
@@ -90,5 +95,5 @@ python3 -m http.server 8000
 - [x] Omplir el centre: Institut Camí de Mar de Calafell (19-12-2026).
 - [ ] Si més endavant hi tornem a posar projectes i contacte (els vam treure el 19-12-2026).
 - [x] On s'allotja: GitHub Pages (19-12-2026).
-- [ ] Canviar el DNS a IONOS perquè salvadorruedapau.com porti a GitHub Pages.
+- [x] DNS d'IONOS apuntat a GitHub Pages (19-12-2026).
 - [ ] Si la web ha de ser en català sol o també en castellà i anglès.
